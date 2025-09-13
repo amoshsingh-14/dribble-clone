@@ -1,0 +1,338 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+html,body{
+    width: 100%;
+    height: 100%;
+    background-color: #F8F7F4;
+    font-family:"Source Serif 4", serif;;
+}
+#page1{
+    height: 110%;
+    width: 100%;
+    /* background-color: crimson; */
+}
+#nav{
+    height: 100px;
+    width: 100%;
+    /* background-color: royalblue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 2.0vw;
+}
+#nav-part1{
+    width: 30%;
+    height: 100%;
+    /* background-color: orange; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+#nav-part1 h4{
+    font-size: 1vw;
+    font-weight: 600;
+    font-family:"Source Serif 4", serif;
+    color:rgb(2, 2, 2)
+}
+#nav img{
+    /* background-color: aqua; */
+    height: 50px;
+}
+#nav-part2{
+    width: 30%;
+    height: 100%;
+    /* background-color: green; */
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+}
+#nav-part2 button{
+    padding:1.1vw 1.5vw;
+    border-radius: 50px;
+    border: 0px;
+    font-weight: 600;
+    background-color: black;
+    color: white;
+    font-size: 0.95vw;
+    justify-self: end;
+}
+#nav-part2 input{
+    margin-right: 1vw;
+    height: 3vw;
+    border-radius: 50px;
+    border:1px solid #F8F7F4;
+    width: 15vw;
+    position: relative;
+    left: 0%;
+}
+#nav-part2 button:nth-last-child(2){
+    background-color: transparent;
+    color: black;
+}
+
+#content{
+    width: 100%;
+    height:calc(100% - 100px);
+    /* background-color: green; */
+    padding-top: 6vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: space-evenly; */
+    gap: 3vw;
+}
+#content h3{
+    width: fit-content;
+    background-color: #FFABE6;
+    border-radius: 50px;
+    padding: 8px 12px;
+    font-size: 1.3vw;
+    font-family: "Source Serif 4", serif;
+    font-weight: 600;
+}
+#content h1{
+    text-align: center;
+  font-family: "Source Serif 4", serif;
+  font-optical-sizing: auto;
+  font-size: 6.2vw;
+  font-weight: 600;
+  line-height: 5.8vw;
+  /* letter-spacing: 0.4vw; */
+}
+#content h4{
+    font-size: 1.5vw;
+    font-weight: 500;
+}
+#content button{
+    background-color: black;
+    color: whitesmoke;
+    font-size: 1.2vw;
+    padding: 1.2vw 1.7vw;
+    border: 0px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-family: "Source Serif 4", serif;
+}
+#bottom{
+    /* margin-top: 10vw; */
+    justify-self:self-end;
+    height: 70%;
+    width: 100%;
+    /* background-color: rosybrown; */
+    align-self: flex-start;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+}
+.elem{
+    display: inline-block;
+    height: 25vw;
+    width: 20vw;
+    margin-right: 30px;
+    /* background-color: royalblue; */
+    border: none;
+}
+.elem img,video{
+    /* display: none; */
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 30px;
+    object-position: center;
+}
+#bottom::-webkit-scrollbar{
+    display: none;
+}
+.scroll{
+
+    display: inline-block;
+    animation-name: anime;
+    animation-duration: 30s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+#page2{
+    width: 100%;
+    min-height: 80%;
+    /* background-color: crimson; */
+    display: flex;
+    flex-direction: column;
+}
+#page2 h2{
+    text-align: center;
+    font-size: 3.7vw;
+    font-family: mona sans;
+    font-weight: 400;
+    /* background-color: #FFABE6; */
+    width: 100%;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+.imag{
+    width: 100%;
+    height: 60%;
+    padding: 20px 40px;
+    width:100%;
+    display: flex;
+    align-items:center;
+    justify-content: space-evenly;
+    object-fit: cover;
+}
+.imag-content{
+    width:100%;
+    height: 100%;
+    /* background-color: yellow; */
+}
+.imag-content img{
+    width: 27vw;
+    margin-left: 30px;
+    height: 20vw;
+    border-radius: 20px;
+    filter:  brightness(0.93);
+}
+.imag-bottom{
+    width:100%;
+    height: 6vh;
+    display: flex;
+    align-items: center;
+    /* background-color: green; */
+    padding: 0 10px;
+}
+.imag-bottom h6{
+    font-size: 1.05vw;
+    /* background-color:darkslateblue ; */
+    width: 26%;
+    text-align: center;
+    font-family: mona sans;
+    font-weight: 500;
+}
+.imag-bottom img{
+    width: 2.2vw;
+    height: 2.2vw;
+    border-radius: 50px;
+}
+.imag-bottom button{
+    border: 0px;
+    background-color: rgba(128, 128, 128, 0.455);
+    border-radius: 3px;
+    padding: 3px 2px;
+    color: rgba(255, 255, 255, 0.894);
+    font-weight: 600;
+    font-size: 0.8vw;
+}
+.bottom-right{
+    display: flex;
+    width: 45%;
+    justify-content: end;
+    align-items: center;
+    /* background-color: crimson; */
+}
+.bottom-right i,p{
+    color: rgba(113, 113, 118, 0.867);
+    margin-left: 0.3vw;
+    font-size: 1.1vw;
+    font-weight: 400;
+}
+#page2 button:nth-last-child(1){
+    margin-top: 50px;
+    align-self:center;
+    padding:20px;
+    border-radius: 30px;
+    margin-bottom: 10vw;
+    border: 1.5px solid black;
+}
+#page2 button:nth-last-child(1) h4{
+    font-size: 1.2vw;
+    font-family: mona sans;
+    font-weight: 500;
+}
+#page2 button:nth-last-child(1):hover{
+    color: rgba(113, 113, 118, 0.867);
+    border-color: rgba(113, 113, 118, 0.867);
+}
+#page3{
+    background-color: #FFDA79;
+    max-width: 100%;
+    height: 110%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:center;
+}
+#page3 h1{
+    font-family:"Source Serif 4", serif ;
+    /* background-color: crimson; */
+    text-align: center;
+    font-size: 6vw;
+    line-height: 5vw;
+    font-weight: 600;
+    letter-spacing: 0.2;
+    width: fit-content;
+    height: 27%;
+}
+#page3 h4{
+    width: fit-content;
+    /* background-color: green; */
+    height: 25%;
+    font-size: 1.6vw;
+    text-align: center;
+    font-weight: 400;
+    font-family: mona sans;
+    line-height: 2.8vw;
+}
+#page3 .button{
+    /* background-color: yellow; */
+}
+.button button{
+    border: 0px;
+    padding: 22px 30px;
+    border-radius: 50px;
+    font-size: 1.15vw;
+    font-weight: 600;
+    font-family: mona sans;
+    margin-left: 15px;
+    filter: contrast(1.8) saturate(1.2);
+    margin-bottom: 50px;
+}
+#page3 .button button:nth-child(1){
+    background-color: black;
+    color: white;
+}
+#page3 .button button:nth-child(1):hover{
+    background-color: rgb(85, 86, 100);
+    filter: none;
+    color: white;
+}
+.button button:nth-last-child(1):hover{
+    color:rgb(85,86,100);
+    background-color: white;
+    filter: saturate(1) contrast(1);
+}
+#page3 h6,a{
+    color: black;
+    font-family: mona sans;
+    font-size: 1.6vw;
+    font-weight: 400;
+}
+
+
+
+
+
+
+
+
+
+
+@keyframes anime {
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(calc(-100% - 4px));
+    }
+    
+}
